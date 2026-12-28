@@ -3,7 +3,7 @@
 > **Can a model measure whether a player "fits" Guardiola's, Klopp's or De Zerbi's playing style?**
 > This project builds an explainable answer from football knowledge and open data, and reports honestly how well it works.
 
-MIAD final project (Master in Artificial Intelligence Applied to Sports, Sports Data Campus / UCAM), graded **97.2/100**.
+MIAD final project (Master in Artificial Intelligence Applied to Sports, Sports Data Campus / UCAM), graded **100/100** (overall master's grade: 97.2/100).
 
 **Live app: [football-player-fit.streamlit.app](https://football-player-fit.streamlit.app)**
 
